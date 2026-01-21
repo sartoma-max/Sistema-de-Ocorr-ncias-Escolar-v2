@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Registro de Ocorrências</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h2>Registro de Ocorrência</h2>
+
+  <input type="text" id="usuario" placeholder="Usuário">
+  <input type="text" id="aluno" placeholder="Nome do aluno">
+  <input type="text" id="turma" placeholder="Turma">
+
+  <select id="tipo">
+    <option>Indisciplina</option>
+    <option>Atraso</option>
+    <option>Falta</option>
+    <option>Outros</option>
+  </select>
+
+  <textarea id="descricao" placeholder="Descrição da ocorrência"></textarea>
+
+  <button onclick="registrar()">Registrar</button>
+
+  <p id="msg"></p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
